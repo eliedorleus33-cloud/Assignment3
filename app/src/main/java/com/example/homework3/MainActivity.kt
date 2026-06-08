@@ -2,7 +2,6 @@ package com.example.homework3
 
 import com.google.android.ads.mediationtestsuite.activities.HomeActivity
 
-package com.example.multiscreendemo
 
 
 import android.content.Intent
@@ -56,4 +55,4 @@ class MainActivity : AppCompatActivity() {
 
 }
 
-open annotation class AppCompatActivity
+annotation class AppCompatActivity

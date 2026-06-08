@@ -1,6 +1,5 @@
 package com.example.homework3
 
-package com.example.multiscreendemo
 
 
 import android.content.Intent

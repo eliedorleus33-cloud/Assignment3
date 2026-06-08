@@ -27,7 +27,7 @@
 
         android:layout_height="wrap_content"
 
-        android:text="Home Screen"
+        android:text="Account Settings"
 
         android:textSize="32sp"
 
@@ -44,7 +44,7 @@
 
         android:layout_height="wrap_content"
 
-        android:text="Welcome!"
+        android:text="Gallery"
 
         android:textSize="20sp"
 
@@ -59,7 +59,7 @@
 
         android:layout_height="wrap_content"
 
-        android:text="You have successfully logged in."
+        android:text="SCAN"
 
         android:textSize="16sp"
 
